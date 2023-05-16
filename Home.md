@@ -1,0 +1,1 @@
+Welcome to the ECOTOURISM-PAGE-OF-CAMERON-HIGHLANDS wiki!
